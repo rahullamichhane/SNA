@@ -1,0 +1,44 @@
+========================================================================
+SOCIAL INFLUENCER IDENTIFICATION - SNA ANALYSIS REPORT
+========================================================================
+
+Dataset: Epinions Signed Social Network (Stanford SNAP)
+Source: https://snap.stanford.edu/data/soc-sign-epinions.html
+
+Network Statistics:
+  Nodes (users):          131,828
+  Edges (trust/distrust): 841,372
+  Trust edges (+1):       717,667
+  Distrust edges (-1):    123,705
+  Avg in-degree:          6.38
+  Avg out-degree:         6.38
+
+Top 15 Social Influencers (ranked by PageRank):
+------------------------------------------------------------------------
+Rank  Node ID     PageRank      In-Degree   Betweenness     Closeness     Eigenvector   
+------------------------------------------------------------------------
+1     25          0.002535      3478        0.049203        0.537750      0.108303      
+2     50524       0.001408      406         0.024141        0.359391      0.006083      
+3     1334        0.001365      1067        0.026100        0.456479      0.057198      
+4     366         0.001145      1566        0.028892        0.479172      0.077074      
+5     11597       0.001143      824         0.017435        0.411450      0.018910      
+6     2293        0.001070      1492        0.013868        0.456342      0.049960      
+7     219         0.001052      835         0.019415        0.428773      0.024817      
+8     2292        0.001021      1833        0.028021        0.481821      0.074124      
+9     14          0.001019      183         0.004022        0.292526      0.001059      
+10    1352        0.000926      1297        0.024331        0.461032      0.084892      
+11    1089        0.000924      1259        0.026783        0.466269      0.042889      
+12    57          0.000923      1109        0.016668        0.442902      0.047365      
+13    433         0.000912      1405        0.022097        0.474467      0.060938      
+14    558         0.000858      400         0.001565        0.405502      0.016591      
+15    693         0.000844      317         0.005530        0.367427      0.017765      
+------------------------------------------------------------------------
+
+Interpretation:
+ - High in-degree: trusted by many users (candidate influencer).
+ - High PageRank: connected to other important/trusted users.
+ - High betweenness: bridges different communities (information broker).
+ - High eigenvector: connected to well-connected neighbours.
+ - The PageRank top node is identified as the leading social influencer.
+
+========================================================================
